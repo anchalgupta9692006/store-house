@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Shore House Booking</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:linear-gradient(to right,#74ebd5,#acb6e5);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* Card */
+.container{
+    background:white;
+    width:350px;
+    padding:20px;
+    border-radius:12px;
+    text-align:center;
+    box-shadow:0 0 20px rgba(0,0,0,0.3);
+}
+
+/* Images */
+.container img{
+    width:100%;
+    border-radius:10px;
+}
+
+.price{
+    color:green;
+    font-size:22px;
+    font-weight:bold;
+}
+
+/* Button */
+button{
+    padding:10px 20px;
+    background:#2196f3;
+    color:white;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#0b7dda;
+}
+
+/* QR Section */
+#qrSection{
+    display:none;
+    margin-top:15px;
+}
+
+.success{
+    color:green;
+    font-weight:bold;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>🏖️ Luxury Shore House</h2>
+
+<!-- ✅ HOUSE IMAGE -->
+<img src="qr.jpeg" alt="QR Image">
+
+<p>Buy it now</p>
+
+<p class="price">Price: ₹5</p>
+
+<button onclick="showQR()">Add To Cart</button>
+
+<!-- ✅ QR PAYMENT -->
+<div id="qrSection">
+
+<h3>Scan QR & Pay</h3>
+
+<img src="house.jpeg" alt="QR Code" width="200">
+
+<p class="success">Payment Screenshot Save ✅</p>
+
+</div>
+
+</div>
+
+<script>
+function showQR(){
+    document.getElementById("qrSection").style.display="block";
+}
+</script>
+
+</body>
+</html>
